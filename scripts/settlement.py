@@ -120,6 +120,15 @@ def validated():
         token = p.with_suffix('.tsr')
         used.add(token)
         timestamp(c,token)
+        award = PROOF/'awards'/p.name
+        if award.is_file():
+            a,_ = read(award)
+            require(set(a)=={'date','awarded_mw','commitment_sha256','report_sha256'}
+                    and a['commitment_sha256']==c['commitment_sha256']
+                    and digest(a['report_sha256'])
+                    and 0<=amount(a['awarded_mw'])<=amount(c['placed_mw']), 'Day-ahead link '+day)
+            used.add(award)
+            c['awarded_mw'] = a['awarded_mw']
         path = folder/p.name
         if not path.is_file():
             evidence.append(dict(c,source='forward',status='pending_settlement'))

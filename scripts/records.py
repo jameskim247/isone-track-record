@@ -71,6 +71,9 @@ def points(evidence):
                        awarded_mw=receipt['awarded_mw'],
                        fill_rate=rate(D(receipt['awarded_mw']), D(receipt['placed_mw'])),
                        settlement_proof_id=receipt['receipt_sha256'])
+        elif row['status']=='pending_settlement' and 'awarded_mw' in receipt:
+            row.update(awarded_mw=receipt['awarded_mw'],
+                       fill_rate=rate(D(receipt['awarded_mw']),D(receipt['placed_mw'])))
         daily.append(signed(DAILY, row))
         cash.append(signed(CASH, receipt))
     return daily, cash
@@ -154,6 +157,11 @@ def output(evidence):
               calculation='Historical and forward cumulative amounts and drawdowns start separately at zero. Periods split at the break. Calendar days outside both series are excluded. Monday weeks. Use priced days only. No partial cash for unresolved dates.',
               units='Hourly order MW summed over both sides and hours, numerically MWh. Fill is cleared divided by submitted volume on priced days.',
               integrity='proof_id hashes sorted compact JSON of the other row fields as strings. Receipt IDs hash receipt bytes. A signed forward timestamp binds date, volume and a digest of private evidence. It cannot validate hidden orders or prices.')
+    if forward:
+        awaiting = [r for r in forward if r['status']=='pending_settlement']
+        meta['forward'].update(awaiting_da_days=sum(not r['awarded_mw'] for r in awaiting),
+                               awaiting_final_rt_days=sum(bool(r['awarded_mw']) for r in awaiting))
+        meta['units'] += ' Pending daily rows show initial modeled fill when DA prices are available. Settled rows use the matched DA and final RT reports. Period totals include priced days only.'
     files={'daily.csv':table(daily,DAILY),'reconciliation.csv':table(a+b,CASH),
            'weekly.csv':table(periods('week'),PERIOD),'monthly.csv':table(periods('month'),PERIOD),
            'summary.csv':table(years,ANNUAL),'publication.json':(json.dumps(meta,indent=2,sort_keys=True)+'\n').encode()}

@@ -42,6 +42,8 @@ Totals use unrounded daily amounts. The full period was used in development. His
 
 December 11–14, 2026 fall outside the record. The first scheduled forward operating day is December 15, 2026. No forward results are included in this historical release.
 
+Daily paper commitments appear after the scheduled market close. Modeled cleared volume follows the ISO-NE day-ahead price report. Daily P&L remains blank until final hourly real-time prices are available, which can take several business days.
+
 ## Data and verification
 
 [Daily](data/core/daily.csv) · [Weekly](data/core/weekly.csv) · [Monthly](data/core/monthly.csv) · [Annual](data/core/summary.csv) · [Reconciliation](data/core/reconciliation.csv) · [Coverage](data/core/publication.json)

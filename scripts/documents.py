@@ -58,6 +58,8 @@ Totals use unrounded daily amounts. The full period was used in development. His
 
 December 11–14, 2026 fall outside the record. The first scheduled forward operating day is December 15, 2026. {coverage}
 
+Daily paper commitments appear after the scheduled market close. Modeled cleared volume follows the ISO-NE day-ahead price report. Daily P&L remains blank until final hourly real-time prices are available, which can take several business days.
+
 ## Data and verification
 
 [Daily](data/core/daily.csv) · [Weekly](data/core/weekly.csv) · [Monthly](data/core/monthly.csv) · [Annual](data/core/summary.csv) · [Reconciliation](data/core/reconciliation.csv) · [Coverage](data/core/publication.json)
@@ -88,7 +90,14 @@ def readme(rows):
         text=f"Operating days through {f[-1]['date']} are shown separately from the historical simulation."
         text+='\n\n| Scheduled | Timely verified | Priced | Pending | Missing | Unverified |\n|---:|---:|---:|---:|---:|---:|'
         text+=f"\n| {len(f)} | {sum(counts[:2])} | {counts[0]} | {counts[1]} | {counts[2]} | {counts[3]} |\n\n"
+        waiting=[r for r in f if r['status']=='pending_settlement']
+        filled=[r for r in waiting if r['awarded_mw']]
+        text+=f"Awaiting day-ahead prices **{len(waiting)-len(filled)}** · Awaiting final real-time prices **{len(filled)}**\n\n"
+        if filled:
+            r=filled[-1]
+            text+=f"Latest pending day-ahead result for {r['date']} · **{D(r['awarded_mw']):,.1f} MWh** modeled cleared of **{D(r['placed_mw']):,.1f} MWh** submitted.\n\n"
         if results:
+            text+=f"Latest priced operating day **{results['latest_settled_date']}**. "
             net=D(results['total_pnl'])
             money=('−' if net<0 else '')+'$'+format(abs(net),',.2f')
             dd=format(-D(results['max_pnl_drawdown']),',.2f')
