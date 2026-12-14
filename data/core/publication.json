@@ -4,8 +4,8 @@
   "fee_per_awarded_mwh": "0.60",
   "fee_stress_per_awarded_mwh": "1.00",
   "forward": {
-    "awaiting_da_days": 1,
-    "awaiting_final_rt_days": 0,
+    "awaiting_da_days": 0,
+    "awaiting_final_rt_days": 1,
     "days": 1,
     "decision_window": "Before 10:00 America/New_York on the preceding calendar date.",
     "first_scheduled_operating_day": "2026-12-15",

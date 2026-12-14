@@ -46,7 +46,9 @@ December 11–14, 2026 fall outside the record. The first scheduled forward oper
 |---:|---:|---:|---:|---:|---:|
 | 1 | 1 | 0 | 1 | 0 | 0 |
 
-Awaiting day-ahead prices **1** · Awaiting final real-time prices **0**
+Awaiting day-ahead prices **0** · Awaiting final real-time prices **1**
+
+Latest pending day-ahead result for 2026-12-15 · **360.0 MWh** modeled cleared of **1,410.0 MWh** submitted.
 
 No forward P&L has settled.
 
