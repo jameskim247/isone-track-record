@@ -135,9 +135,9 @@ def output(evidence):
     forward, b=points(new)
     daily=replay+forward
     hist=summary(replay)
-    require(len(replay)==2170 and hist['total_pnl']=='2306656.470000' and
-            hist['max_pnl_drawdown']=='-93438.660000' and hist['gross_pnl']=='2710574.070000'
-            and hist['awarded_mw']=='673196.000000' and hist['placed_mw']=='1369924.500000','Historical totals')
+    require(len(replay)==2170 and hist['total_pnl']=='6919969.410000' and
+            hist['max_pnl_drawdown']=='-280315.980000' and hist['gross_pnl']=='8131722.210000'
+            and hist['awarded_mw']=='2019588.000000' and hist['placed_mw']=='4109773.500000','Historical totals')
     def periods(freq):
         return list(groups(replay,freq))+list(groups(forward,freq))
     years=periods('year')

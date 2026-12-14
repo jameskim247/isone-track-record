@@ -74,7 +74,7 @@ def read(path):
 def priced(r):
     require(type(r['missing_auction_prices']) is int and r['missing_auction_prices']==0, 'Missing price count')
     placed = amount(r['placed_mw'])
-    require(0<=placed<=D('3957.6'), 'Daily submitted volume')
+    require(0<=placed<=D('11872.8'), 'Daily submitted volume')
     if not r['unpriced_orders']:
         awards, fees = amount(r['awarded_mw']), amount(r['fees'])
         require((awards or amount(r["gross_pnl"])==0) and 0<=awards<=placed and fees==D('0.60')*awards, 'Volume or fees '+r['date'])
@@ -116,7 +116,7 @@ def validated():
             continue
         require(set(c)=={'date','status','placed_mw','sealed_utc','commitment_sha256','evidence_sha256'} and
                 label=='sealed' and digest(c['commitment_sha256']) and
-                0<=amount(c['placed_mw'])<=D('3957.6'), 'Decision commitment '+day)
+                0<=amount(c['placed_mw'])<=D('11872.8'), 'Decision commitment '+day)
         token = p.with_suffix('.tsr')
         used.add(token)
         timestamp(c,token)

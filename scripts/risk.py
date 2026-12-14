@@ -45,7 +45,7 @@ def output(daily):
     values=[D(r['pnl']) for r in rows]
     best=set(sorted(range(len(values)),key=values.__getitem__)[-10:])
     add('without_best_ten',[v if i not in best else D(0) for i,v in enumerate(values)])
-    require(abs(min(sum(values[i:i+365]) for i in range(len(rows)-364))-D('139921.975'))<D('.001'),'Rolling minimum')
+    require(abs(min(sum(values[i:i+365]) for i in range(len(rows)-364))-D('419765.925'))<D('.001'),'Rolling minimum')
     keys=['date','pnl','cumulative_pnl','pnl_drawdown']
     return {RISK/'stress.csv':table(cases,list(cases[0])),
             ASSETS/'isone-historical-performance-data.csv':table([{k:r[k] for k in keys} for r in rows],keys)}

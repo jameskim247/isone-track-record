@@ -3,17 +3,17 @@ import re
 from records import ROOT, END, FIRST, D, sha, require, summary
 
 BINDINGS = {
-    "data/docs/fees.md": "1058c96752f47e409085d2a99cc11a18ca2ae6da8fe478ac61e28eeb866d1d48",
-    "data/docs/submission-credit.md": "616b50099b03129358014ac850426ef8eafbac3fa7360bbfbcd3ae2898587206",
-    "data/docs/isone-investor-overview.md": "a43849200d80db2f997e254cf6297fee16a82f8c2d573208e55b4ce1e5e7c810",
-    "data/docs/currentiq-isone-investor-brief.pdf": "3e0ad05add6a4934e346657bf4605f76e6e7002892e30ddc22d61665fa755527",
-    "data/docs/assets/isone-historical-performance.png": "69212cf013f8dcdbc61a7933a4f6a10f8e43e0186f06a71c4ac3ca99295de966",
+    "data/docs/fees.md": "734b9ef3181ba56a81b6687b9aac4d5f0cb21c597d17392aaf98f2ac752d3959",
+    "data/docs/submission-credit.md": "10e109ccd578b1604cb0a59baa1ec80b40e477d9322dfd584392a9bdc9cb5d7a",
+    "data/docs/isone-investor-overview.md": "06a521e7c8a38b01e676abbdf12f152f2f9c2ced07a13043734ff9d18cc5d026",
+    "data/docs/currentiq-isone-investor-brief.pdf": "0033ce71c05e1391fe56ad03c5b435c1df4013b30e19f1ead5c7673a06224c9f",
+    "data/docs/assets/isone-historical-performance.png": "d607384518c35b07a03eddaa6e2426e4d123f34ca8557889693f51fa60039aa0",
     "data/docs/assets/snapshot-2026-12-10/README.md": "53f8a6b1c5a7f07b07c7d7367fe704d154894aa1800e5a1dc848dc3fde6129a4",
-    "data/risk/stress.md": "f84571f1d3d60d1d3ab7c9df97c120df1d7c48c9938d60114e594a8b121a72f9",
-    "data/risk/stress_daily.csv": "6645ae44824677dba6e06fee00e56b6c3a56d4a5cbc08bf512345d487ffec99e",
-    "data/risk/execution_daily.csv": "096fd52514c796b38f77a9f76d0e4e637cb8262a3c8b20ceac0e7a8d20bcee4d"
+    "data/risk/stress.md": "381b733f4dfdd0771bdff1898895443d185cf3d75d6f28caa48410e5ad137e01",
+    "data/risk/stress_daily.csv": "b38a66bb4bf0b32e9183130d04b1844aa120213729b6cbcf2efc44a4d5d5ec93",
+    "data/risk/execution_daily.csv": "6319b92b29a43f20a4e97b8020af52f493f25724fdeb0960073ea87fe7cd22e9"
 }
-HISTORICAL_RECEIPTS = "ce0ce3e08a05b6fb08dbe1de6201c485417e2cdf5746727a0d6c93a309f7287a"
+HISTORICAL_RECEIPTS = "201b46c03dab55d034e350d9c910372cee6b8ec726d1a575f3ce0c530eb89473"
 TEMPLATE = """# CurrentIQ | ISO-NE Virtual Trading
 
 **Systematic electricity-market trading research for capital and execution partners.**
@@ -30,9 +30,9 @@ January 1, 2021–December 10, 2026 · 2,170 historical daily observations
 
 | Portfolio | Modeled net P&L | Maximum modeled drawdown |
 |---|---:|---:|
-| **Core** | **$2,306,656** | **$93,439** |
+| **Core** | **$6,919,969** | **$280,316** |
 
-**Basis.** Core is a hypothetical, grid-aware portfolio of virtual supply offers and demand bids. Its rules are fixed and the models refit monthly. The historical simulation uses unchanged market prices and awards a quantity only when the day-ahead price strictly crosses the order limit. A tie receives no award. Modeled net P&L deducts $0.60 per awarded MWh. At $1.00 per awarded MWh, total modeled net P&L falls to $2,037,378. The simulation excludes market impact, financing and additional participant-specific charges. No trades were executed.
+**Basis.** Core is a hypothetical, grid-aware portfolio of virtual supply offers and demand bids. Its rules are fixed and the models refit monthly. The historical simulation uses unchanged market prices and awards a quantity only when the day-ahead price strictly crosses the order limit. A tie receives no award. Modeled net P&L deducts $0.60 per awarded MWh. At $1.00 per awarded MWh, total modeled net P&L falls to $6,112,134. The simulation excludes market impact, financing and additional participant-specific charges. Execution capacity at this size is unverified. No trades were executed.
 
 ### Annualized daily P&L Sharpe
 
@@ -44,15 +44,15 @@ The ratio uses mean daily net dollar P&L divided by its sample standard deviatio
 
 | Period | Modeled net P&L |
 |---|---:|
-| 2021 | $279,531 |
-| 2022 | $343,730 |
-| 2023 | $225,531 |
-| 2024 | $388,770 |
-| 2025 | $583,733 |
-| 2026 through December 10 | $485,361 |
-| **Total** | **$2,306,656** |
+| 2021 | $838,594 |
+| 2022 | $1,031,189 |
+| 2023 | $676,593 |
+| 2024 | $1,166,311 |
+| 2025 | $1,751,199 |
+| 2026 through December 10 | $1,456,084 |
+| **Total** | **$6,919,969** |
 
-Totals use unrounded daily amounts. The full period was used in development. Historical input arrival times could not be independently established for every decision. A source-timing screen retained 1,354 days, including none in 2021 or 2022. With other days held flat, annualized modeled net P&L was $280,456 versus $387,986 for the full replay. [Coverage and limitations](data/docs/isone-investor-overview.md#historical-evidence)
+Totals use unrounded daily amounts. The full period was used in development. Historical input arrival times could not be independently established for every decision. A source-timing screen retained 1,354 days, including none in 2021 or 2022. With other days held flat, annualized modeled net P&L was $841,369 versus $1,163,958 for the full replay. [Coverage and limitations](data/docs/isone-investor-overview.md#historical-evidence)
 
 ### Forward coverage
 
@@ -79,7 +79,7 @@ def readme(rows):
     common=[r for r in history if '2024-01-01'<=r['date']<='2026-11-30']
     for subset,n,sharpe in [(history,2170,'2.939'),(common,1065,'3.456')]:
         require(len(subset)==n and format(D(summary(subset)['annualized_pnl_mean_to_stdev']),'.3f')==sharpe,'Published Sharpe')
-    require(summary(common)['total_pnl']=='1463947.375000','Comparison window')
+    require(summary(common)['total_pnl']=='4391842.125000','Comparison window')
     f=[r for r in rows if r['date']>=FIRST]
     text='No forward results are included in this historical release.'
     if f:

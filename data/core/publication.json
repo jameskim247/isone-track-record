@@ -20,17 +20,17 @@
     "last": "2026-12-10",
     "priced_days": 2170,
     "results": {
-      "annualized_pnl": "387985.996106",
+      "annualized_pnl": "1163957.988318",
       "annualized_pnl_mean_to_stdev": "2.938621",
-      "awarded_mw": "673196.000000",
+      "awarded_mw": "2019588.000000",
       "fill_rate": "0.49141102",
-      "gross_pnl": "2710574.070000",
+      "gross_pnl": "8131722.210000",
       "latest_settled_date": "2026-12-10",
-      "max_pnl_drawdown": "-93438.660000",
-      "mean_day_pnl": "1062.975332",
-      "placed_mw": "1369924.500000",
-      "total_pnl": "2306656.470000",
-      "worst_day_pnl": "-40722.975000"
+      "max_pnl_drawdown": "-280315.980000",
+      "mean_day_pnl": "3188.925995",
+      "placed_mw": "4109773.500000",
+      "total_pnl": "6919969.410000",
+      "worst_day_pnl": "-122168.925000"
     }
   },
   "integrity": "proof_id hashes sorted compact JSON of the other row fields as strings. Receipt IDs hash receipt bytes. A signed forward timestamp binds date, volume and a digest of private evidence. It cannot validate hidden orders or prices.",

@@ -14,9 +14,9 @@ January 1, 2021–December 10, 2026 · 2,170 historical daily observations
 
 | Portfolio | Modeled net P&L | Maximum modeled drawdown |
 |---|---:|---:|
-| **Core** | **$2,306,656** | **$93,439** |
+| **Core** | **$6,919,969** | **$280,316** |
 
-**Basis.** Core is a hypothetical, grid-aware portfolio of virtual supply offers and demand bids. Its rules are fixed and the models refit monthly. The historical simulation uses unchanged market prices and awards a quantity only when the day-ahead price strictly crosses the order limit. A tie receives no award. Modeled net P&L deducts $0.60 per awarded MWh. At $1.00 per awarded MWh, total modeled net P&L falls to $2,037,378. The simulation excludes market impact, financing and additional participant-specific charges. No trades were executed.
+**Basis.** Core is a hypothetical, grid-aware portfolio of virtual supply offers and demand bids. Its rules are fixed and the models refit monthly. The historical simulation uses unchanged market prices and awards a quantity only when the day-ahead price strictly crosses the order limit. A tie receives no award. Modeled net P&L deducts $0.60 per awarded MWh. At $1.00 per awarded MWh, total modeled net P&L falls to $6,112,134. The simulation excludes market impact, financing and additional participant-specific charges. Execution capacity at this size is unverified. No trades were executed.
 
 ### Annualized daily P&L Sharpe
 
@@ -28,15 +28,15 @@ The ratio uses mean daily net dollar P&L divided by its sample standard deviatio
 
 | Period | Modeled net P&L |
 |---|---:|
-| 2021 | $279,531 |
-| 2022 | $343,730 |
-| 2023 | $225,531 |
-| 2024 | $388,770 |
-| 2025 | $583,733 |
-| 2026 through December 10 | $485,361 |
-| **Total** | **$2,306,656** |
+| 2021 | $838,594 |
+| 2022 | $1,031,189 |
+| 2023 | $676,593 |
+| 2024 | $1,166,311 |
+| 2025 | $1,751,199 |
+| 2026 through December 10 | $1,456,084 |
+| **Total** | **$6,919,969** |
 
-Totals use unrounded daily amounts. The full period was used in development. Historical input arrival times could not be independently established for every decision. A source-timing screen retained 1,354 days, including none in 2021 or 2022. With other days held flat, annualized modeled net P&L was $280,456 versus $387,986 for the full replay. [Coverage and limitations](data/docs/isone-investor-overview.md#historical-evidence)
+Totals use unrounded daily amounts. The full period was used in development. Historical input arrival times could not be independently established for every decision. A source-timing screen retained 1,354 days, including none in 2021 or 2022. With other days held flat, annualized modeled net P&L was $841,369 versus $1,163,958 for the full replay. [Coverage and limitations](data/docs/isone-investor-overview.md#historical-evidence)
 
 ### Forward coverage
 
