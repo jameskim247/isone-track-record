@@ -4,12 +4,14 @@
   "fee_per_awarded_mwh": "0.60",
   "fee_stress_per_awarded_mwh": "1.00",
   "forward": {
-    "days": 0,
+    "awaiting_da_days": 1,
+    "awaiting_final_rt_days": 0,
+    "days": 1,
     "decision_window": "Before 10:00 America/New_York on the preceding calendar date.",
     "first_scheduled_operating_day": "2026-12-15",
     "last_scheduled_operating_day": "2027-12-14",
     "missing_days": 0,
-    "pending_days": 0,
+    "pending_days": 1,
     "priced_days": 0,
     "results": {},
     "unverified_days": 0
@@ -34,7 +36,7 @@
     }
   },
   "integrity": "proof_id hashes sorted compact JSON of the other row fields as strings. Receipt IDs hash receipt bytes. A signed forward timestamp binds date, volume and a digest of private evidence. It cannot validate hidden orders or prices.",
-  "last_record": "2026-12-10",
+  "last_record": "2026-12-15",
   "market_impact": false,
   "outside_record": {
     "first": "2026-12-11",
@@ -42,5 +44,5 @@
   },
   "portfolio": "Core",
   "sizing_basis": "Submitted quantities as modeled. Strict DA limit crossing. No award at equality.",
-  "units": "Hourly order MW summed over both sides and hours, numerically MWh. Fill is cleared divided by submitted volume on priced days."
+  "units": "Hourly order MW summed over both sides and hours, numerically MWh. Fill is cleared divided by submitted volume on priced days. Pending daily rows show initial modeled fill when DA prices are available. Settled rows use the matched DA and final RT reports. Period totals include priced days only."
 }
