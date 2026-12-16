@@ -1,13 +1,13 @@
 # CurrentIQ | ISO-NE Virtual Trading
 
-Jan 1, 2023 to Dec 14, 2026 · 1,444 daily observations  
+Jan 1, 2023 to Dec 15, 2026 · 1,445 daily observations  
 Simulated P&L in USD after modeled costs.
 
 [Investor brief (PDF)](currentiq-isone-investor-brief.pdf) · [Repository](../../README.md)
 
 | Cumulative P&L | Annualized Sharpe | Maximum drawdown | Worst day |
 |---:|---:|---:|---:|
-| **$5,052,945** | **3.230** | **-$280,316** | **-$119,428** |
+| **$5,050,495** | **3.228** | **-$280,316** | **-$119,428** |
 
 ![Cumulative P&L and drawdown](assets/performance.svg)
 
@@ -18,7 +18,7 @@ Simulated P&L in USD after modeled costs.
 | 2023 | $676,593 | -$133,202 | -$98,621 |
 | 2024 | $1,166,311 | -$165,841 | -$119,428 |
 | 2025 | $1,751,199 | -$280,316 | -$99,615 |
-| 2026 | $1,458,842 | -$183,071 | -$75,715 |
+| 2026 | $1,456,393 | -$183,071 | -$75,715 |
 
 ## Coverage
 
