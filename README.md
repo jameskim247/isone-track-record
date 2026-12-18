@@ -13,20 +13,16 @@ Simulated P&L in USD after modeled costs.
 
 ## Annual results
 
-| Year | P&L | Maximum drawdown | Worst day | Required capital | ROC |
-|---|---:|---:|---:|---:|---:|
-| 2023 | $676,593 | -$133,202 | -$98,621 | Pending | Pending |
-| 2024 | $1,166,311 | -$165,841 | -$119,428 | Pending | Pending |
-| 2025 | $1,751,199 | -$280,316 | -$99,615 | Pending | Pending |
-| 2026 | $1,456,600 | -$183,071 | -$75,715 | Pending | Pending |
+| Year | P&L | Maximum drawdown | Worst day |
+|---|---:|---:|---:|
+| 2023 | $676,593 | -$133,202 | -$98,621 |
+| 2024 | $1,166,311 | -$165,841 | -$119,428 |
+| 2025 | $1,751,199 | -$280,316 | -$99,615 |
+| 2026 | $1,456,600 | -$183,071 | -$75,715 |
 
 ## Coverage
 
 Blank amounts are pending and excluded from totals. A zero is a reported result. Each period shows reported days and calendar days within the dates shown. Partial periods include only reported days.
-
-Required capital covers operating needs plus twice maximum drawdown. ROC includes 4% annual interest on available cash. Trading P&L excludes interest.
-
-Simulated fills exclude own-price impact. Executable depth remains unverified. Published bid data do not establish executable volume at individual nodes.
 
 ## Risk
 
