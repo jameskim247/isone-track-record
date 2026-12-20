@@ -1,14 +1,14 @@
 # CurrentIQ | ISO-NE Virtual Trading
 
-Jan 1, 2023 to Dec 17, 2026 · 1,447 daily observations
+Jan 1, 2023 to Dec 19, 2026 · 1,449 daily observations
 
-Simulated P&L in USD.
+Simulated P&L in USD. Includes estimates pending ISO updates. See daily records.
 
 [Investor brief (PDF)](data/docs/currentiq-isone-investor-brief.pdf) · [Investor overview](data/docs/isone-investor-overview.md)
 
 | Cumulative P&L | Annualized Sharpe | Maximum drawdown | Worst day |
 |---:|---:|---:|---:|
-| **$5,052,502** | **3.227** | **-$280,316** | **-$119,428** |
+| **$5,053,240** | **3.225** | **-$280,316** | **-$119,428** |
 
 ![Cumulative P&L and drawdown](data/docs/assets/performance.svg)
 
@@ -19,7 +19,7 @@ Simulated P&L in USD.
 | 2023 | $676,593.03 | 2.690 | -$133,202 | -$98,621 | $671,472.27 | 106.06% |
 | 2024 | $1,166,310.58 | 3.078 | -$165,841 | -$119,428 | $536,468.58 | 225.60% |
 | 2025 | $1,751,199.03 | 4.021 | -$280,316 | -$99,615 | $868,197.28 | 209.36% |
-| 2026 YTD | $1,458,399.21 | 3.158 | -$183,071 | -$75,715 | $689,283.14 | 220.50% |
+| 2026 YTD | $1,459,137.76 | 3.151 | -$183,071 | -$75,715 | $689,283.14 | 220.68% |
 
 Capital includes operating cash and a risk reserve. ROC includes 4% annual interest on available cash.
 
