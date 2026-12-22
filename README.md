@@ -2,7 +2,7 @@
 
 Jan 1, 2023 to Dec 21, 2026 · 1,451 daily observations
 
-Simulated P&L in USD. Includes estimates pending ISO updates. See daily records.
+Simulated P&L in USD.
 
 [Investor brief (PDF)](data/docs/currentiq-isone-investor-brief.pdf) · [Investor overview](data/docs/isone-investor-overview.md)
 
