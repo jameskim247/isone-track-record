@@ -1,0 +1,2 @@
+period_start,period_end,days,total_pnl,annualized_pnl,sharpe,annualized_roc_pct,max_drawdown,max_drawdown_pct,worst_day,positive_months,months
+2023-01-01,2026-11-30,1430,4938770.800000,1260595.344056,2.7069,76.9011,-319621.340000,-19.4981,-134683.820000,34,47
