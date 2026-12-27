@@ -2,7 +2,7 @@
 
 These strategies trade day-ahead versus real-time prices across New England settlement locations.
 
-**Simulated results · January 1, 2023 – December 17, 2026 · 1,447 days**  
+**Simulated results · January 1, 2023 – December 20, 2026 · 1,450 days**  
 After modeled price impact and settlement charges. The strategies were developed and ranked with knowledge of this history.
 
 [One-page brief](investor-brief.pdf) · [Daily records and CSV guide](data/README.md) · [Methodology](methodology.md) · [All markets](https://github.com/jameskim247/currentiq-power-trading)
@@ -11,8 +11,8 @@ After modeled price impact and settlement charges. The strategies were developed
 
 | Choice | P&L / year | Sharpe | ROC | Max drawdown | Worst day | Positive months |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **[Short](data/strategies/short/daily.csv)** | $1.24M | 2.69 | 75.9% | -19.5% | -$135K | 34 / 48 |
-| **[Balanced](data/strategies/balanced/daily.csv)** | $1.05M | 2.49 | 70.4% | -16.5% | -$114K | 38 / 48 |
+| **[Short](data/strategies/short/daily.csv)** | $1.24M | 2.68 | 75.8% | -19.5% | -$135K | 34 / 48 |
+| **[Balanced](data/strategies/balanced/daily.csv)** | $1.05M | 2.49 | 70.3% | -16.5% | -$114K | 38 / 48 |
 
 P&L, Sharpe and return on capital (ROC) are annualized. Drawdown is measured against modeled funding. The first two rows led the ranking at the original selection date.
 
@@ -20,10 +20,10 @@ P&L, Sharpe and return on capital (ROC) are annualized. Drawdown is measured aga
 
 ## Trading P&L by year
 
-| Choice | 2023 | 2024 | 2025 | 2026 to Dec 17 | Total |
+| Choice | 2023 | 2024 | 2025 | 2026 to Dec 20 | Total |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| Short | $580,112 | $1,388,536 | $2,036,601 | $927,935 | $4,933,184 |
-| Balanced | $496,436 | $995,025 | $1,639,123 | $1,035,018 | $4,165,602 |
+| Short | $580,112 | $1,388,536 | $2,036,601 | $927,969 | $4,933,218 |
+| Balanced | $496,436 | $995,025 | $1,639,123 | $1,035,170 | $4,165,754 |
 
 Dollar results cover only the dates shown. Individual years are not annualized.
 
