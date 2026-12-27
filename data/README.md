@@ -27,7 +27,7 @@ One row per operating date. The two running measures continue across calendar ye
 
 ```csv
 date,pnl,cumulative_pnl,drawdown
-2026-12-17,5906.350000,4935541.750000,-142654.080000
+2026-12-17,3195.690000,4933183.530000,-145012.300000
 ```
 
 | Column | Meaning |
@@ -45,16 +45,16 @@ Weeks run Monday through Sunday. Boundary weeks count only the days in the recor
 
 ```csv
 period_start,period_end,days,calendar_days,pnl,max_drawdown,worst_day,positive_days
-2026-12-07,2026-12-13,7,7,354.370000,-6596.610000,-4611.730000,4
+2026-12-07,2026-12-13,7,7,-1023.610000,-6873.100000,-4507.980000,3
 ```
 
 ## 3. Monthly · 48 rows
 
-Each row covers a calendar month. December 2026 recorded **-3,229.05 USD** over 17 days. Of those, 11 were profitable.
+Each row covers a calendar month. December 2026 recorded **-5,587.27 USD** over 17 days. Of those, 10 were profitable.
 
 ```csv
 period_start,period_end,days,calendar_days,pnl,max_drawdown,worst_day,positive_days
-2026-12-01,2026-12-17,17,31,-3229.050000,-15840.980000,-15664.800000,11
+2026-12-01,2026-12-17,17,31,-5587.270000,-15600.350000,-15600.350000,10
 ```
 
 ### Columns shared by weekly and monthly files
@@ -78,7 +78,7 @@ One row per calendar year, through December 17, 2026. The first row starts on Ja
 
 ```csv
 year,period_start,period_end,days,calendar_days,pnl,max_drawdown,worst_day,sharpe,positive_months,months
-2026,2026-01-01,2026-12-17,351,365,930292.830000,-296499.090000,-91190.630000,1.7559,8,12
+2026,2026-01-01,2026-12-17,351,365,927934.610000,-296499.090000,-91190.630000,1.7516,8,12
 ```
 
 The date bounds, day counts, P&L, drawdown and worst day use the definitions above. These additional fields describe performance within each year.
@@ -96,7 +96,7 @@ The full-period summary used in the headline comparison. This file uses the comp
 
 ```csv
 period_start,period_end,days,total_pnl,annualized_pnl,sharpe,annualized_roc_pct,max_drawdown,max_drawdown_pct,worst_day,positive_months,months
-2023-01-01,2026-12-17,1447,4935541.750000,1244970.793884,2.6882,75.9479,-319621.340000,-19.4981,-134683.820000,34,48
+2023-01-01,2026-12-17,1447,4933183.530000,1244375.942260,2.6870,75.9116,-319621.340000,-19.4981,-134683.820000,34,48
 ```
 
 | Column | Meaning |
@@ -116,7 +116,7 @@ Calendar periods and one `full` row. The file contains returns and downside as p
 
 ```csv
 period,period_start,period_end,roc_pct,max_drawdown_pct,worst_day_pct
-full,2023-01-01,2026-12-17,301.0867,-19.4981,-8.2162
+full,2023-01-01,2026-12-17,300.9428,-19.4981,-8.2162
 ```
 
 | Column | Meaning |
@@ -127,6 +127,6 @@ full,2023-01-01,2026-12-17,301.0867,-19.4981,-8.2162
 | `max_drawdown_pct` | Most negative within-period drawdown as a percentage of funding. |
 | `worst_day_pct` | Lowest daily P&L during the period as a percentage of funding. |
 
-Each alternative uses one fixed full-history funding denominator for all rows. For Short, the cumulative trading ROC was **301.09%** across 1447 days. Multiplying that percentage by 365 and dividing by 1447 gives the **75.95% annualized trading ROC** in `performance.csv`. Neither figure estimates what a smaller pilot would earn.
+Each alternative uses one fixed full-history funding denominator for all rows. For Short, the cumulative trading ROC was **300.94%** across 1447 days. Multiplying that percentage by 365 and dividing by 1447 gives the **75.91% annualized trading ROC** in `performance.csv`. Neither figure estimates what a smaller pilot would earn.
 
 [Return to overview](../README.md)
