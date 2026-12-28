@@ -2,7 +2,7 @@
 
 These strategies trade day-ahead versus real-time prices across New England settlement locations.
 
-**Simulated results · January 1, 2023 – December 26, 2026 · 1,456 days**  
+**Simulated results · January 1, 2023 – December 27, 2026 · 1,457 days**  
 After modeled price impact and settlement charges. The strategies were developed and ranked with knowledge of this history.
 
 [One-page brief](investor-brief.pdf) · [Daily records and CSV guide](data/README.md) · [Methodology](methodology.md) · [All markets](https://github.com/jameskim247/currentiq-power-trading)
@@ -20,10 +20,10 @@ P&L, Sharpe and return on capital (ROC) are annualized. Drawdown is measured aga
 
 ## Trading P&L by year
 
-| Choice | 2023 | 2024 | 2025 | 2026 to Dec 26 | Total |
+| Choice | 2023 | 2024 | 2025 | 2026 to Dec 27 | Total |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| Short | $580,112 | $1,388,536 | $2,036,601 | $931,971 | $4,937,220 |
-| Balanced | $496,436 | $995,025 | $1,639,123 | $1,037,292 | $4,167,876 |
+| Short | $580,112 | $1,388,536 | $2,036,601 | $931,886 | $4,937,134 |
+| Balanced | $496,436 | $995,025 | $1,639,123 | $1,037,311 | $4,167,895 |
 
 Dollar results cover only the dates shown. Individual years are not annualized.
 
