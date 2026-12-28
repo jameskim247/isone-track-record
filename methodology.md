@@ -11,7 +11,7 @@ A cleared demand bid buys at the day-ahead price and sells at the real-time pric
 - **Balanced** — Uses both day-ahead purchases and sales. Partial awards can leave a directional position.
 - **Short** — Focuses on selling day-ahead where real-time prices are expected to be lower.
 
-The replay uses hourly energy curves where available through August 2026. It estimates the response in hours without those curves and models price differences between locations. It applies the daily uplift and fees on submitted and awarded orders. Actual uplift, awards and prices in hours without published supply curves remain uncertain. December 2026 figures use reconstructed orders. Input publication times could not be verified for every observation. The replay uses preliminary signals when final prices arrived too late for the bid.
+The replay uses hourly energy curves where available through August 2026. It estimates the response in hours without those curves and models price differences between locations. It applies the daily uplift and fees on submitted and awarded orders. Actual uplift, awards and prices in hours without published supply curves remain uncertain. We could not verify every input publication time. The replay uses preliminary signals when final prices arrived too late for the bid.
 
 Price impact is the modeled change in clearing price caused by the submitted orders. A portfolio is evaluated as one account, including interacting orders and common charges. Its results cannot be reproduced by adding the component returns. Historical market data cannot establish actual incremental fills, participant-specific credit terms or final invoices.
 
@@ -36,9 +36,6 @@ At selection, each calendar segment had to be profitable, as did the full record
 
 The original choices were ordered by the geometric mean of ordinary and adverse Sharpe and trading ROC. Sharpe equals mean daily trading P&L divided by its sample standard deviation times the square root of 365. It includes zero days and does not adjust for serial correlation. Maximum drawdown is the largest decline in cumulative P&L from the preceding high, including a zero opening balance. Correlations use daily P&L on matching dates.
 
-## Recent results
+## Record verification
 
-Estimated market charges or preliminary prices apply to 2026-12-21 to 2026-12-26.
-
-Orders for 2026-12-21 to 2026-12-26 were reconstructed after the cutoff. These dates do not establish on-time decisions.
-
+All results are modeled. Estimates and reconstructed orders may be included. [Verify a daily ID](data/README.md#decision-verification).
